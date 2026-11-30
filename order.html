@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อ — Body Scent</title>
+  <meta name="description" content="กรอกรายละเอียดเพื่อสั่งซื้อสินค้า Body Scent">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">Body Scent</a>
+
+      <button class="nav-toggle" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div style="max-width: 640px; margin-inline: auto;">
+
+          <div class="section-title text-center">
+            <h1>สั่งซื้อสินค้า</h1>
+            <p class="lead">กรอกรายละเอียดด้านล่างเพื่อยืนยันคำสั่งซื้อ</p>
+          </div>
+
+          <form id="orderForm">
+
+            <div class="field">
+              <label for="customerName">ชื่อลูกค้า</label>
+              <input class="input" type="text" id="customerName" name="customerName" required>
+            </div>
+
+            <div class="field">
+              <label for="contact">เบอร์โทร / Line</label>
+              <input class="input" type="text" id="contact" name="contact" required>
+            </div>
+
+            <div class="field">
+              <label for="items">รายการสินค้า</label>
+              <textarea class="textarea" id="items" name="items" rows="2" style="min-height: 72px;" required></textarea>
+              <p class="muted mt-2 mb-0" style="font-size: 0.875rem;">
+                ต้องการสินค้าอื่นเพิ่ม พิมพ์ต่อในช่องนี้ได้ หรือ
+                <a class="link-line" href="product.html">เลือกสินค้าอีกครั้ง</a>
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="total">จำนวนเงินรวม (บาท)</label>
+              <input class="input" type="number" id="total" name="total" min="0" inputmode="numeric" required>
+            </div>
+
+            <div class="field">
+              <label for="note">หมายเหตุ (ไม่บังคับ)</label>
+              <textarea class="textarea" id="note" name="note"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--solid btn--block mt-4">ยืนยันสั่งซื้อ</button>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="logo">Body Scent</a>
+          <p class="mt-2">เติมกลิ่นหอมที่ใช่ให้เข้ากับมู้ดของคุณในทุกวัน</p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>เลือกตามมู้ด</h4>
+          <ul>
+            <li><a href="product.html?mood=fresh">Fresh</a></li>
+            <li><a href="product.html?mood=sweet">Sweet</a></li>
+            <li><a href="product.html?mood=confident">Confident</a></li>
+            <li><a href="product.html?mood=romance">Romance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        &copy; 2026 Body Scent
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
